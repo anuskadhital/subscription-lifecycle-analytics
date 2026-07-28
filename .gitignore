@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Power BI backup files
+*.pbix.autosave
+
+# Python virtual environments
+venv/
+.venv/
