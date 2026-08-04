@@ -9,7 +9,7 @@ np.random.seed(42)
 Faker.seed(42)
 
 
-def generate_customers(num_customers=500):
+def generate_customers(num_customers=5000):
 
     states = [
         "Texas",
